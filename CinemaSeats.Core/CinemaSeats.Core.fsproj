@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Types.fs" />
+    <Compile Include="Layout.fs" />
+    <Compile Include="Tickets.fs" />
+    <Compile Include="Validation.fs" />
+    <Compile Include="Booking.fs" />
+    <Compile Include="Storage.fs" />
+    <Compile Include="Service.fs" />
+  </ItemGroup>
+
+</Project>
