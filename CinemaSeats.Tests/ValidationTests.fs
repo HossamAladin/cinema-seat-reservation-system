@@ -32,3 +32,10 @@ let run () =
 
     test "Validation: showtime is reported before seat and name problems" (fun () ->
         equal (Some(InvalidShowtime "x")) (Validation.validate (Layout.emptyGrid ()) "x" "" 0 0))
+
+    test "Validation: already reserved seat is rejected" (fun () ->
+        let grid = Layout.reserve (Layout.emptyGrid ()) 2 2
+        equal (Some(AlreadyReserved(2, 2))) (Validation.validate grid st "Mohamed" 2 2))
+
+    test "Validation: Arabic customer name is accepted" (fun () ->
+        equal None (Validation.validate (Layout.emptyGrid ()) st "محمد جمال" 1 1))
